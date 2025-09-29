@@ -1,0 +1,22 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`FirstStepsApp > should match snapshot 1`] = `
+<div>
+  <div
+    style="padding: 20px;"
+  >
+    <h1>
+      Carrito de compra
+    </h1>
+    <div
+      data-testid="ItemCounter"
+    />
+    <div
+      data-testid="ItemCounter"
+    />
+    <div
+      data-testid="ItemCounter"
+    />
+  </div>
+</div>
+`;
